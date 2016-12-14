@@ -12,8 +12,8 @@
 
 ## Release 0.5.1
 
-- [x] 添加文章目录
-- [x] 新增目录widget侧栏展示，并支持浮动`fixed`布局.
+- [x] 添加文章目录（支持`post`与`widget`两种方式展示）
+- [x] 新增支持目录在`widget`展示时，浮动布局.
 - [x] 修改文章内容页，不展示其他无关`widget`
 - [x] 调整category、tag、tagclound、archive、recent_posts、lastest_comments、hot_comment_posts等组件显示隐藏策略，使得整体简洁
 - [ ] 发布版本0.5.1
