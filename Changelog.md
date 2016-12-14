@@ -1,0 +1,22 @@
+
+## Release 0.5.0
+
+- [x] 修改主题整理样式和布局.
+- [x] 新增最新评论和热门文章.
+- [x] 新增支持国内微信、微博、QQ、Qzone分享
+- [x] 修改代码样式和字体
+- [x] footer右下角添加联系信息.
+- [x] 添加多说评论，并添加评论人UA已经地理位置信息展示.
+- [x] 修改标签云支持渐变色.
+- [x] 发布版本0.5.0
+
+## Release 0.5.1
+
+- [x] 添加文章目录
+- [x] 新增目录widget侧栏展示，并支持浮动`fixed`布局.
+- [x] 修改文章内容页，不展示其他无关`widget`
+- [x] 调整category、tag、tagclound、archive、recent_posts、lastest_comments、hot_comment_posts等组件显示隐藏策略，使得整体简洁
+- [ ] 发布版本0.5.1
+
+
+……continue
