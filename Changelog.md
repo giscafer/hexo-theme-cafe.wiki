@@ -17,7 +17,7 @@
 - [x] 修改文章内容页，不展示其他无关`widget`
 - [x] 调整`category、tag、tagclound、archive、recent_posts、lastest_comments、hot_comment_posts`等组件显示隐藏策略，使得主题整体简洁，而不是展示所有插件填满窗口而眼花缭乱
 - [X] 修改`category`分类样式
-- [ ] 发布版本`0.5.1`
+- [X] 发布版本`0.5.1`
 
 
 ……continue
