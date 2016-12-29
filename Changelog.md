@@ -22,6 +22,6 @@
 ## Release 0.5.2
 
 - [x] 修改归档展示样式布局，以list方式展示
-
+- [x] 修改已知bug
 
 ……continue
