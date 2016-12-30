@@ -25,7 +25,7 @@
 - [x] 修改已知bug
 - [x] 文章页添加返回顶部按钮
 
-## v0.5.3 TODO List
+## v0.5.3 TODO LIST
 
 - [ ] 修改搜索为站内搜索，通过集成`hexo-generator-search`插件生成search.xml高速搜索本站文章
 - [ ] 添加社交按钮面板
