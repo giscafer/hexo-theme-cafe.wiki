@@ -29,6 +29,7 @@
 
 - [ ] 修改搜索为站内搜索，通过集成`hexo-generator-search`插件生成search.xml高速搜索本站文章
 - [ ] 添加社交按钮面板
+- [ ] add mathjax(latex公式) support
 - [ ] 其他
 
 ……continue
