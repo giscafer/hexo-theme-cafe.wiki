@@ -26,9 +26,9 @@
 - [x] 文章页添加返回顶部按钮
 
 ## v0.5.3 TODO LIST
-
+- [x] 修改归档日期格式
+- [x] 添加社交账号展示widget
 - [ ] 修改搜索为站内搜索，通过集成`hexo-generator-search`插件生成search.xml高速搜索本站文章
-- [ ] 添加社交按钮面板
 - [ ] add mathjax(latex公式) support
 - [ ] 其他
 
