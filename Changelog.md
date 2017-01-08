@@ -25,9 +25,15 @@
 - [x] 修改已知bug
 - [x] 文章页添加返回顶部按钮
 
-## v0.5.3 TODO LIST
+## Release 0.5.3
+
 - [x] 修改归档日期格式
 - [x] 添加社交账号展示widget
+- [X] 更改搜索框样式
+- [X] 添加回到顶部按钮
+
+## v0.5.4 TODO LIST
+
 - [ ] 修改搜索为站内搜索，通过集成`hexo-generator-search`插件生成search.xml高速搜索本站文章
 - [ ] add mathjax(latex公式) support
 - [ ] 其他
