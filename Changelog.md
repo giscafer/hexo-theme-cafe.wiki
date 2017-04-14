@@ -1,3 +1,10 @@
+## Feature
+
+- [x] 添加网易云跟帖插件系统
+- [ ] add mathjax(latex公式) support
+- [x] 添加友情链接widget
+- [x] 修复已经样式问题
+
 
 ## Release 0.5.0
 
@@ -36,10 +43,3 @@
 - [X] 更改搜索框样式
 - [X] 调整为所有页面显示 回到顶部按钮
 
-## v0.5.5 TODO LIST
-
-- [ ] 修改搜索为站内搜索，通过集成`hexo-generator-search`插件生成search.xml高速搜索本站文章
-- [ ] add mathjax(latex公式) support
-- [ ] 其他
-
-……continue
