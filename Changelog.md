@@ -1,7 +1,7 @@
-## Feature
+## Release 1.0
 
 - [x] 添加网易云跟帖插件系统
-- [ ] add mathjax(latex公式) support
+- [x] 添加 mathjax(latex公式) 支持
 - [x] 添加友情链接widget
 - [x] 修复已经样式问题
 
